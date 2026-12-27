@@ -11,6 +11,8 @@ reveal his surname) inside the 140-character gate.
 
 import os
 
+# The setup names the useless hint; the punchline is that Biscuit, the
+# one witness who could help, is keeping his surname to himself.
 ENTRY = (
     "Sorry, I forgot again: my hint is 'the dog, but formal,' and Biscuit "
     "has stared at me for ten minutes without revealing his surname."
